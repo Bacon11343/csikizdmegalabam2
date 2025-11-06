@@ -1,0 +1,61 @@
+body {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    
+    margin: 0;
+    padding: 0;
+    background-color: #070024;
+
+}
+
+h1 {
+    color: white;
+    text-transform: capitalize;
+    text-align: center;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+p {
+    color: white;
+    text-transform: capitalize;
+    text-align: center;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+h2 {
+    color: white;
+    text-transform: capitalize;
+    text-align: center;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.peti-btn {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    background-image: url(peti.png);
+    background-size: cover;
+    border: none;
+    border-radius: 5px;
+    padding: 50px 50px;
+    display: block;
+margin: 0 auto;
+    font-size: 16px;
+    color: white;
+}
+.láb-btn {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    background-image: url(láb.webp);
+    background-size: cover;
+    border: none;
+    border-radius: 5px;
+    padding: 20px 40px;
+    display: block;
+margin: 0 auto;
+    font-size: 16px;
+    color: white;
+}
+input {
+    display: block;
+    color: white;
+    margin: 0 auto;
+     background-color: #270850;
+    border-radius: 5px;
+}
+input::placeholder {
+    color: rgb(80, 32, 73);
+}
